@@ -4,7 +4,52 @@ This project is built on the **Sakila sample database for MySQL**, a widely used
 
 You can download the Sakila database from the official MySQL documentation: [Sakila Sample Database](https://dev.mysql.com/doc/sakila/en/).
 
-<hr width="50%" color="#5597" />
+---
+
+# Table of Contents
+
+- [Sakila Database Procedures and Views](#sakila-database-procedures-and-views)
+- [Procedure transactional Update film prices](#procedure-transactional-update-film-prices)
+    - [Description](#description)
+    - [My conceptual procedural flow on this procedure](#my-conceptual-procedural-flow-on-this-procedure)
+    - [Input & Output Parameters](#1-input--output-parameters)
+    - [Error Handling](#2-error-handling)
+    - [Success Message](#3-success-message)
+    - [Example Usage](#4-example-usage)
+- [Procedure Transactional Customer Discount](#procedure-transactional-customer-discount)
+    - [Description](#description-1)
+    - [Input & Output Parameters](#1-input--output-parameters-1)
+    - [Error Handling](#2-error-handling-1)
+    - [Success Message](#3-success-message-1)
+    - [Example Usage](#4-example-usage-1)
+- [View Customer Report](#view-customer-report)
+    - [Description](#description-2)
+    - [Columns in the View](#1-columns-in-the-view)
+    - [Example Usage](#2-example-usage-2)
+- [View Rental Report](#view-rental-report)
+    - [Description](#description-3)
+    - [Columns in the View](#1-columns-in-the-view-1)
+    - [Example Usage](#2-example-usage-3)
+- [Author](#author)
+
+---
+
+# Project Structure
+
+**Project**
+
+```
+Project/
+├─ transaccional/
+│ ├─ get_top_customers_with_discount.sql
+│ └─ update_film_price_transaction.sql
+├─ views/
+│ ├─ view_customer_activity.sql
+│ └─ view_rental_report.sql
+
+```
+
+---
 
 # Procedure transactional Update film prices
 
@@ -174,7 +219,7 @@ Create 15% coupons for the top 10 customers (valid for 30 days)
 
 ---
 
-# -View `view_customer_activity`
+# View Customer Report
 
 ## Description
 
@@ -218,7 +263,7 @@ This query retrieves all customers with more than 10 rentals, ordered by the tot
 
 ---
 
-# View `view_rental_report`
+# View Rental Report
 
 ## Description
 
